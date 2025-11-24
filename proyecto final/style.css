@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+nav button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.ocultar {
+    display: none;
+}
+
+section {
+    margin-top: 20px;
+    padding: 15px;
+    background: white;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+td, th {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
